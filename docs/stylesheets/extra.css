@@ -2309,8 +2309,8 @@ html body .md-content .md-typeset .grid.cards img.lks-partner-logo--wide{height:
 /* ═══════════════════════════════════════════════════════════════
    PROGRAMY WSPARCIA — KLUB PRO
    Baner programu (bez powiększania), ramka ze źródłami finansowania
-   i galeria: jedno szerokie zdjęcie + kwadratowe miniatury, które
-   po kliknięciu otwierają pełne zdjęcie (glightbox, wspólna galeria).
+   i galeria: małe kwadratowe miniatury (5 w rzędzie, na telefonie 4),
+   które po kliknięciu otwierają pełne zdjęcie (glightbox, wspólna galeria).
    ═══════════════════════════════════════════════════════════════ */
 .md-typeset img.lks-kp-banner {
   display: block;
@@ -2330,8 +2330,8 @@ html body .md-content .md-typeset .grid.cards img.lks-partner-logo--wide{height:
 .md-typeset .lks-kp-note p { margin: 0; }
 .md-typeset .lks-kp-gallery {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.6rem;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
   margin: 0.8rem 0 1.6rem;
 }
 .md-typeset .lks-kp-gallery a {
@@ -2361,8 +2361,8 @@ html body .md-content .md-typeset .grid.cards img.lks-partner-logo--wide{height:
 }
 @media screen and (max-width: 44.9375em) {
   .md-typeset .lks-kp-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.45rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.3rem;
   }
 }
 @media (prefers-reduced-motion: reduce) {
