@@ -2376,3 +2376,36 @@ html body .md-content .md-typeset .grid.cards img.lks-partner-logo--wide{height:
 @media screen and (max-width: 44.9375em) {
   .lks-pro .lks-pro__site { grid-column: 1 / -1; margin: 0 0 0.9rem; }
 }
+
+/* Programy wsparcia — „Aktywni Lokalnie”: rząd logotypów (program,
+   MSiT, Fundacja Orły Sportu) na białych kafelkach, także w trybie
+   ciemnym, bo znaki graficzne mają białe tło. */
+.md-typeset .lks-al-logos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 0.4rem 0 1.2rem;
+}
+.md-typeset .lks-al-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 96px;
+  padding: 0.6rem 0.9rem;
+  background: #fff;
+  border: 1px solid var(--lks-border);
+  border-radius: var(--lks-r-sm);
+}
+.md-typeset .lks-al-logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 64px;
+  border-radius: 0;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .lks-al-logos { gap: 0.4rem; }
+  .md-typeset .lks-al-logo { height: 64px; padding: 0.4rem 0.5rem; }
+  .md-typeset .lks-al-logo img { max-height: 44px; }
+}

@@ -2,8 +2,8 @@
 title: Programy wsparcia
 description: >-
   Programy, które wspierają szkolenie młodych koszykarzy ŁKS Koszykówka
-  Męska, w tym Program wspierania klubów sportowych KLUB PRO Ministerstwa
-  Sportu i Turystyki.
+  Męska: Program wspierania klubów sportowych KLUB PRO oraz program
+  „Aktywni Lokalnie” Ministerstwa Sportu i Turystyki.
 ---
 
 # Programy wsparcia
@@ -89,4 +89,30 @@ Dofinansowanie z programu wspiera codzienne szkolenie naszych drużyn młodzież
   <a class="glightbox" href="../assets/klub-pro-18.webp" data-gallery="klub-pro" data-title="W drodze na turniej"><img class="no-lightbox" src="../assets/klub-pro-18-min.webp" width="360" height="360" alt="W drodze na turniej" loading="lazy"></a>
   <a class="glightbox" href="../assets/klub-pro-19.webp" data-gallery="klub-pro" data-title="Zajęcia na plaży"><img class="no-lightbox" src="../assets/klub-pro-19-min.webp" width="360" height="360" alt="Zajęcia na plaży" loading="lazy"></a>
   <a class="glightbox" href="../assets/klub-pro-20.webp" data-gallery="klub-pro" data-title="Trening biegowy wieczorem"><img class="no-lightbox" src="../assets/klub-pro-20-min.webp" width="360" height="360" alt="Trening biegowy wieczorem" loading="lazy"></a>
+</div>
+
+## :material-account-group-outline: Aktywni Lokalnie { #aktywni-lokalnie }
+
+<div class="lks-al-logos">
+  <span class="lks-al-logo"><img class="no-lightbox" src="../assets/logo-aktywni-lokalnie.webp" width="511" height="241" alt="Logo programu Aktywni Lokalnie" loading="lazy"></span>
+  <span class="lks-al-logo"><img class="no-lightbox" src="../assets/logo-msit.webp" width="657" height="203" alt="Logo Ministerstwa Sportu i Turystyki" loading="lazy"></span>
+  <span class="lks-al-logo"><img class="no-lightbox" src="../assets/logo-orly-sportu.webp" width="323" height="148" alt="Logo Fundacji Orły Sportu" loading="lazy"></span>
+</div>
+
+<div class="lks-kp-note" markdown>
+
+Projekt dofinansowany ze środków Ministerstwa Sportu i Turystyki w ramach programu „Aktywni Lokalnie”. Operatorem programu jest Fundacja Orły Sportu.
+
+</div>
+
+### Galeria zdjęć { #aktywni-lokalnie-galeria }
+
+<div class="lks-kp-gallery">
+  <a class="glightbox" href="../assets/aktywni-1.webp" data-gallery="aktywni-lokalnie" data-title="Wspólne zdjęcie dzieci z zawodnikami i trenerami ŁKS"><img class="no-lightbox" src="../assets/aktywni-1-min.webp" width="360" height="360" alt="Wspólne zdjęcie dzieci z zawodnikami i trenerami ŁKS" loading="lazy"></a>
+  <a class="glightbox" href="../assets/aktywni-2.webp" data-gallery="aktywni-lokalnie" data-title="Uczestnicy zajęć z dyplomami"><img class="no-lightbox" src="../assets/aktywni-2-min.webp" width="360" height="360" alt="Uczestnicy zajęć z dyplomami" loading="lazy"></a>
+  <a class="glightbox" href="../assets/aktywni-3.webp" data-gallery="aktywni-lokalnie" data-title="Młodzi zawodnicy z dyplomami i trenerami"><img class="no-lightbox" src="../assets/aktywni-3-min.webp" width="360" height="360" alt="Młodzi zawodnicy z dyplomami i trenerami" loading="lazy"></a>
+  <a class="glightbox" href="../assets/aktywni-4.webp" data-gallery="aktywni-lokalnie" data-title="Mecz dzieci w hali"><img class="no-lightbox" src="../assets/aktywni-4-min.webp" width="360" height="360" alt="Mecz dzieci w hali" loading="lazy"></a>
+  <a class="glightbox" href="../assets/aktywni-5.webp" data-gallery="aktywni-lokalnie" data-title="Dzieci z transparentem ŁKS"><img class="no-lightbox" src="../assets/aktywni-5-min.webp" width="360" height="360" alt="Dzieci z transparentem ŁKS" loading="lazy"></a>
+  <a class="glightbox" href="../assets/aktywni-6.webp" data-gallery="aktywni-lokalnie" data-title="Trener z młodymi zawodnikami"><img class="no-lightbox" src="../assets/aktywni-6-min.webp" width="360" height="360" alt="Trener z młodymi zawodnikami" loading="lazy"></a>
+  <a class="glightbox" href="../assets/aktywni-7.webp" data-gallery="aktywni-lokalnie" data-title="Zawodnicy ŁKS na hali"><img class="no-lightbox" src="../assets/aktywni-7-min.webp" width="360" height="360" alt="Zawodnicy ŁKS na hali" loading="lazy"></a>
 </div>
