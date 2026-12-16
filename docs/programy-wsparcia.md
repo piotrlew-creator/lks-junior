@@ -60,7 +60,8 @@ Dofinansowanie z programu wspiera codzienne szkolenie naszych drużyn młodzież
 
 -   :material-star-outline: **Fundacja LOTTO im. Haliny Konopackiej**
 
-    Operator krajowy programu.
+    Operator krajowy programu: prowadzi nabór, zawiera umowy z klubami
+    i rozlicza program.
 
     [:material-open-in-new: KLUB PRO na stronie Fundacji](https://www.fundacjalotto.pl/klub-pro/){ target=_blank rel="noopener" }
 
@@ -99,9 +100,53 @@ Dofinansowanie z programu wspiera codzienne szkolenie naszych drużyn młodzież
   <span class="lks-al-logo"><img class="no-lightbox" src="../assets/logo-orly-sportu.webp" width="323" height="148" alt="Logo Fundacji Orły Sportu" loading="lazy"></span>
 </div>
 
+**Aktywni Lokalnie** to ogólnopolski program Ministerstwa Sportu i Turystyki, który wspiera lokalne stowarzyszenia, fundacje i kluby sportowe w upowszechnianiu sportu. Finansuje otwarte, ogólnodostępne zajęcia i wydarzenia sportowo-rekreacyjne dla dzieci, młodzieży, dorosłych i seniorów.
+
+Celem programu jest promowanie zdrowotnych, społecznych i wychowawczych wartości sportu oraz wspieranie lokalnych inicjatyw, które zachęcają mieszkańców do aktywności fizycznej.
+
+### Jak program pomaga naszemu Klubowi { #aktywni-lokalnie-pomoc }
+
+Dzięki dofinansowaniu możemy zapraszać do koszykówki nie tylko naszych zawodników, ale też dzieci i rodziny z okolicy. Program pozwala organizować m.in.:
+
+<div class="grid cards" markdown>
+
+-   :material-basketball: **Otwarte zajęcia**
+
+    Ogólnodostępne treningi i zajęcia sportowe dla dzieci i młodzieży.
+
+-   :material-trophy-variant-outline: **Turnieje i wydarzenia**
+
+    Turnieje, pikniki i spotkania sportowe dla lokalnej społeczności.
+
+-   :material-account-group-outline: **Wspólna aktywność**
+
+    Sport, który łączy dzieci, rodziców i mieszkańców.
+
+</div>
+
+### Źródła finansowania { #aktywni-lokalnie-finansowanie }
+
 <div class="lks-kp-note" markdown>
 
 Projekt dofinansowany ze środków Ministerstwa Sportu i Turystyki w ramach programu „Aktywni Lokalnie”. Operatorem programu jest Fundacja Orły Sportu.
+
+</div>
+
+<div class="grid cards" markdown>
+
+-   :material-bank-outline: **Ministerstwo Sportu i Turystyki**
+
+    Finansuje program ze środków budżetu państwa.
+
+    [:material-open-in-new: gov.pl/web/sport](https://www.gov.pl/web/sport){ target=_blank rel="noopener" }
+
+-   :material-star-outline: **Fundacja Orły Sportu**
+
+    Operator programu. Fundacja działa od 1991 roku i rozwija sport
+    powszechny w Polsce.
+
+    [:material-open-in-new: orlysportu.pl](https://orlysportu.pl/){ target=_blank rel="noopener" }<br>
+    [:material-open-in-new: aktywni-lokalnie.pl](https://aktywni-lokalnie.pl/){ target=_blank rel="noopener" }
 
 </div>
 

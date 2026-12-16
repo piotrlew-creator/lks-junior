@@ -67,7 +67,7 @@ drużyny, każdą z własnym trenerem.
 <a class="lks-group" href="u19/">
   <span class="lks-group__media"><img class="no-lightbox" src="../assets/kafel-u19-druzyny.webp" alt=""></span>
   <span class="lks-group__name">U19</span>
-  <span class="lks-group__coach">P.&nbsp;Trepka</span>
+  <span class="lks-group__coach">P.&nbsp;Trepka<br>A.&nbsp;Fabiszewski</span>
   <span class="lks-group__age">chłopcy urodzeni w&nbsp;<span class="lks-nw">2008&nbsp;roku</span> <span class="lks-nw">i&nbsp;młodsi</span></span>
 </a>
 
