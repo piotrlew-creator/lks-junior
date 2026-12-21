@@ -46,6 +46,17 @@
   {% endif %}
 {% endblock %}
 
+{#
+  Trening naborowy 29.12.2026 na samej górze Aktualności (na Start baner
+  wstawia home.html). Baner znika sam 29.12.2026 o 20:00.
+#}
+{% block tabs %}
+  {{ super() }}
+  {% if page and page.url == "aktualnosci/" %}
+    {% include "partials/nabor-2026-12.html" %}
+  {% endif %}
+{% endblock %}
+
 {% block scripts %}
   {# Stały pasek na telefonie: „Zapisy” prowadzi na stronę „Dołącz” (tam są
      numery koordynatorów), „Zadzwoń” łączy z biurem Klubu. Poza telefonem ukryty. #}
